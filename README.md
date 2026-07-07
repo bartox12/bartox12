@@ -2,7 +2,7 @@
 
 I'm a mathematics student focused on **quantitative finance, stochastic modelling and machine learning** — I like turning mathematical models into working Python code.
 
-Open to internships and junior roles in data science / quantitative analysis. Based in Poland.
+Open to junior roles in data science / quantitative analysis. Based in Poland.
 
 **Stack:** Python · pandas · NumPy · scikit-learn · statsmodels
 
