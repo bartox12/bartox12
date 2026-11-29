@@ -19,4 +19,4 @@ I'm looking for an internship or graduate role in quantitative research, quant d
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/bart%C5%82omiej-mielcarz-0ab0ab362/)
+[LinkedIn](https://www.linkedin.com/in/bart%C5%82omiej-mielcarz-0ab0ab362/) · [markizu1@gmail.com](mailto:markizu1@gmail.com)
